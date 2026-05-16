@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+
+body{
+    width:100%;
+    height:100%;
+    display:flex;
+    justify-content:center;
+    align-content:center;
+}
+main{
+    border-radius:2px;
+    margin-top:3%;
+    text-align:center;
+    width:30vw;
+    height:85vh;
+    border:0.5px solid rgba(0, 0, 0, 0.119);
+}
+
+#myform
+{   
+    border-radius:10px;
+    background-color:#f5f6f7;
+    margin:auto;
+    width:27vw;
+    height:75vh;
+    padding:2rem;
+    position:relative;
+}
+
+input{
+    display:block;
+    width:23rem;
+    height:1.9rem;
+    margin-left:auto;
+    margin-right:auto;
+    margin:5px;
+    border-radius:5px;
+    border:1px solid rgba(0, 0, 0, 0.418);
+    padding-left:10px;
+}
+
+div{
+    text-align:left;
+    margin-left:-1rem;
+    margin-bottom:10px;
+}
+
+label{
+    font-size:1rem;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#submit{
+    width:200px;
+    height:30px;
+    background-color:rgb(243, 70, 22);
+    border:none;
+    color:white;
+    font-size:1.1rem;
+    border-radius:8px;
+    position:absolute;
+    bottom:5px;
+    right:10px;
+    transition:all 0.5s ease;
+
+}
+#submit:hover{
+    background-color:red;
+    cursor:pointer;
+    box-shadow:0.5px 0.5px 3px 0.5px black;
+}
+
+h1{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size:1.3rem;
+    margin-top:10px;
+    color:rgb(255, 55, 0);
+}
+.heading{
+    margin:5px;
+    width:100%;
+    height:40px;
+    text-align:center;
+}
+
+.error{
+    width:80%;
+    height:1.1rem;
+    margin-left:4rem;
+    color:red;
+    font-weight:bolder;
+    font-size:0.9rem;
+    text-align:center;
+}
+
+input:focus{
+    outline:none;
+    border:3px solid green;
+}
+
+.ie{
+    border:2px solid red;
+}
+
+.valid{
+    background-image:url(accept.png);
+   background-size:20px;
+   background-repeat:no-repeat;
+    background-position:right 10px center;
+}
+
+#reset{
+    width:100px;
+    height:30px;
+    background-color:rgb(79, 115, 244);
+    color:white;
+    font-size:1rem;
+    border-radius:8px;
+    border:none;
+    margin-left:25px;
+    font-weight:bolder;
+    text-align:center;
+    transition:all 0.5s ease;
+}
+#reset:hover{
+    cursor:pointer;
+    box-shadow:1px 1px 5px 0.5px black;
+}

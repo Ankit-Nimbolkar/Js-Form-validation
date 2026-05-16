@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <div class="heading">
+            <h1>User Registration</h1>
+        </div>
+        <form id="myform" name="myform" method="post">
+            <div>
+                <label for="fname">Name </label>
+                <input type="text" name="fname" id="fname" required>
+                <div class="error"></div>
+            </div>
+            <div>
+                <label for="femail">email </label>
+                <input type="email" name="femail" id="femail" required>
+                <div class="error"></div>
+
+            </div>
+            <div>
+                <label for="fphone">phone </label>
+                <input type="tel" name="fphone" id="fphone" required>
+                <div class="error"></div>
+
+            </div>
+            <div>
+                <label for="fpass">Password </label>
+                <input type="password" name="fpass" id="fpass" required>
+                <div class="error"></div>
+
+            </div>
+            <div>
+                <label for="cpass">Confirm Password </label>
+                <input type="password" name="cpass" id="fcpass" required>
+                <div class="error"></div>
+
+            </div>
+
+            <input type="submit" value="submit" id="submit">
+            <input type="reset" value="reset" id="reset">
+        </form>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
